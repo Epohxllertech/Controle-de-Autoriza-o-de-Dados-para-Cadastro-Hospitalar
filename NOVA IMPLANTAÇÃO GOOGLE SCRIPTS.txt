@@ -1,0 +1,15 @@
+NOVA IMPLANTAÇÃO GOOGLE SCRIPTS
+
+Nova implantação
+
+Implantação atualizada.
+
+Versão 1 em 24 de mai. de 2026, 14:14
+
+Código de implantação
+AKfycbzO2BtESkCuTOfRgwYw428AgPhteZy9df3K1aS6TKpnnGOY6zdlQb5c6i2tkv1MLzMh
+
+
+App da Web
+URL
+https://script.google.com/macros/s/AKfycbzO2BtESkCuTOfRgwYw428AgPhteZy9df3K1aS6TKpnnGOY6zdlQb5c6i2tkv1MLzMh/exec
